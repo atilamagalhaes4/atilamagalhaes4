@@ -1,8 +1,6 @@
 ### Olá, eu sou o Átila 👋
 
-Desenvolvedor de Maragojipe – BA. Atualmente trabalho no estaleiro e crio apps e sites, principalmente com **TypeScript, Angular e Firebase**.
-
-Estou aberto a oportunidades e a projetos em parceria — se tiver uma ideia de app ou site, me chama.
+Desenvolvedor de Maragojipe – BA. Atualmente trabalho no estaleiro e, por fora, crio apps e sites, principalmente com **TypeScript, Angular e Firebase**.
 
 **Stack:** TypeScript · JavaScript · Angular · Node/Express · Firebase · MySQL · MongoDB · Java · Python
 
